@@ -2,31 +2,41 @@ import "./App.css";
 import Accordion from "./Accordion";
 
 function App() {
-  const items = [
+  const topics = [
     {
-      title: "JavaScript Basics",
-      content: "Learn variables, functions, and loops in JavaScript.",
+      heading: "🚀 Blast Off with JavaScript!",
+      description:
+        "Start your coding adventure by mastering variables, loops, and functions — the building blocks of the web!",
     },
     {
-      title: "React.js Overview",
-      content: "Understand components, state, and props in React.",
+      heading: "⚛️ Meet React: The UI Magician",
+      description:
+        "Dive into the world of components, props, and state — and build interfaces that wow users effortlessly.",
     },
     {
-      title: "Node.js",
-      content: "Basics of server-side development with Node.js.",
+      heading: "🛠️ Build the Backend with Node.js",
+      description:
+        "Go behind the scenes of the web and learn how servers, APIs, and databases come together in Node.js.",
     },
     {
-      title: "Full-Stack Development",
-      content: "Build full-stack apps with React and Node.js.",
+      heading: "🌐 Full-Stack Fusion",
+      description:
+        "Combine your frontend and backend skills to create full-powered web apps that do it all — like a coding superhero!",
     },
   ];
+
   return (
-    <>
-      <h1 className="flex justify-center mt-2 ml-2 font-extrabold text-red-700">
-        Accordian
-      </h1>
-      <Accordion item={items} />
-    </>
+    <div className="min-h-screen bg-gradient-to-br from-gray-100 to-gray-200 px-4 py-10">
+      <div className="max-w-3xl mx-auto text-center mb-10">
+        <h1 className="text-4xl font-extrabold text-gray-800 mb-4">
+          📚 Accordion
+        </h1>
+        <p className="text-gray-600 text-lg">
+          Click on a topic to expand and learn more.
+        </p>
+      </div>
+      <Accordion item={topics} />
+    </div>
   );
 }
 
