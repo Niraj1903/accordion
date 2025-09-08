@@ -1,4 +1,6 @@
 import React from "react";
+import { FaAngleDown } from "react-icons/fa6";
+import { FaAngleUp } from "react-icons/fa6";
 
 const Accordion = ({ item }) => {
   return (
@@ -12,6 +14,8 @@ const Accordion = ({ item }) => {
             {items.title}
           </div>
           <div className="px-4 py-3 text-gray-700">{items.content}</div>
+          <FaAngleDown />
+          <FaAngleUp />
         </div>
       ))}
     </div>
