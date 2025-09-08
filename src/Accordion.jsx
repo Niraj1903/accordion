@@ -1,8 +1,9 @@
-import React from "react";
+import React, { useState } from "react";
 import { FaAngleDown } from "react-icons/fa6";
 import { FaAngleUp } from "react-icons/fa6";
 
 const Accordion = ({ item }) => {
+  const [toggle, setToggle] = useState(null);
   return (
     <div className="w-full max-w-xl mx-auto mt-8 space-y-4">
       {item.map((items, index) => (
